@@ -1,0 +1,174 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Estilo do corpo da página */
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    color: #202124;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+  /* Navegação no topo */
+  .top-nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 16px 24px;
+    gap: 20px;
+  }
+  
+  .top-nav a {
+    text-decoration: none;
+    color: #202124;
+    font-size: 14px;
+  }
+  
+  .grid-icon {
+    width: 24px;
+    height: 24px;
+    background-image: url('https://ssl.gstatic.com/gb/images/bar/al-icon.png');
+    background-size: cover;
+    cursor: pointer;
+  }
+  
+  .login-btn {
+    background-color: #1a73e8;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  /* Logo do Google */
+  .logo {
+    display: flex;
+    justify-content: center;
+    margin-top: 150px;
+  }
+  
+  /* Seção de busca */
+  .search-section {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  /* Caixa de busca */
+  .search-box {
+    width: 580px;
+    height: 44px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    padding: 0 14px;
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+  }
+  
+  .search-icon {
+    width: 20px;
+    height: 20px;
+    background-image: url('https://www.gstatic.com/images/icons/material/system/1x/search_black_20dp.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.4;
+    margin-right: 10px;
+  }
+  
+  .search-input {
+    flex: 1;
+    height: 38px;
+    border: none;
+    font-size: 16px;
+    outline: none;
+  }
+  
+  .icons-right {
+    display: flex;
+    gap: 10px;
+  }
+  
+  /* Ícones ao lado do input */
+  .keyboard-icon,
+  .mic-icon,
+  .lens-icon {
+    width: 20px;
+    height: 20px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    cursor: pointer;
+    filter: brightness(0) saturate(100%);
+  }
+  
+  .keyboard-icon {
+    background-image: url('https://www.gstatic.com/images/icons/material/system/1x/keyboard_black_20dp.png');
+  }
+  
+  .mic-icon {
+    background-image: url('https://www.gstatic.com/images/branding/googlemic/2x/googlemic_color_24dp.png');
+  }
+  
+  .lens-icon {
+    background-image: url('https://www.gstatic.com/images/icons/material/system/1x/camera_alt_black_20dp.png');
+  }
+  
+  /* Botões abaixo da barra de busca */
+  .buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 10px;
+  }
+  
+  .buttons button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+    font-size: 14px;
+    color: #3c4043;
+    cursor: pointer;
+  }
+  
+  .buttons button:hover {
+    border: 1px solid #dadce0;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Rodapé */
+  footer {
+    margin-top: auto;
+    background-color: #f2f2f2;
+    font-size: 14px;
+    color: #70757a;
+  }
+  
+  .location {
+    padding: 12px 24px;
+    border-bottom: 1px solid #dadce0;
+  }
+  
+  .footer-links {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 24px;
+  }
+  
+  .footer-links a {
+    color: #70757a;
+    text-decoration: none;
+    margin-right: 20px;
+  }
+  
+  .footer-links a:hover {
+    text-decoration: underline;
+  }
